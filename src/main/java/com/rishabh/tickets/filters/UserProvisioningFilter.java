@@ -1,7 +1,7 @@
 package com.rishabh.tickets.filters;
 
 
-import com.rishabh.tickets.domain.User;
+import com.rishabh.tickets.domain.entities.User;
 import com.rishabh.tickets.repositories.UserRepository;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

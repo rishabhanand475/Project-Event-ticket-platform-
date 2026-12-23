@@ -1,4 +1,4 @@
-package com.rishabh.tickets.domain;
+package com.rishabh.tickets.domain.entities;
 
 import jakarta.persistence.*;
 import lombok.*;
